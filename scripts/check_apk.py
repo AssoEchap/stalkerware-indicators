@@ -36,7 +36,7 @@ def check(iocs, rules, path, verbose=False):
     if res:
         if verbose:
             print("Known Stalkerware hash for {}".format(res))
-            stalkerware = True
+        stalkerware = True
     else:
         if verbose:
             print("App hash not in the indicator database")
@@ -62,7 +62,7 @@ def check(iocs, rules, path, verbose=False):
         if res:
             if verbose:
                 print("Known Stalkerware certificate for {}".format(res))
-                stalkerware = True
+            stalkerware = True
         else:
             if verbose:
                 print("Certificate not in the indicators")
